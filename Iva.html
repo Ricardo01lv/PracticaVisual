@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Ejercicios</title>
+    <script src = "Iva.js"></script>
+    <link rel="stylesheet" href="Iva.css">
+</head>
+<body>
+    <header>
+        <h1>RM</h1>
+    </header>
+
+    <!-- Parte 1 -->
+    <div id="cont">
+        <div class="espacio">
+            <h1>Tabla 5</h1>
+            <input type="number" id="num1" placeholder="Numero 1">
+            <input type="number" id="num2" placeholder="Numero 2">
+            <button onclick="Numeros()">Tabla 5</button>
+            <br>
+            <input type="text" id="resultado1" placeholder="Resultado" readonly>
+            <div>
+                
+            </div>
+        </div>
+
+    <!-- Parte 2 -->
+        <div class="espacio">
+            <h1>IVA</h1>
+            <input type="number" id="producto" placeholder="Precio Producto">
+            <input type="number" id="iva" placeholder="iva">
+            <button onclick="compra()">Calcular con Iva</button>
+            <br>
+            <input type="text" id="resultado2" placeholder="Resultado" readonly>
+            <div>
+                
+            </div>
+        </div>
+
+    <!-- Parte 3 -->
+        <div class="espacio">
+            <h1>Area</h1>
+            <input type="number" id="cuadrado" placeholder="Digite lado del cuadrado">
+            <button onclick="areaPerimetro()">Hallar</button>
+            <p>Area: </p>
+            <input type="text" id="resultado3.1" placeholder="Resultado" readonly>
+            <p>Perimetro: </p>
+            <input type="text" id="resultado3.2" placeholder="Resultado" readonly>
+            <div>
+                
+            </div>
+            <br>
+            <div>
+                
+            </div>
+        </div>
+
+<!-- Parte 4 -->
+      <div class="espacio">
+    <h1>Calcular ingredientes</h1>
+    <label for="comensales">Número de comensales:</label>
+    <input type="number" id="comensales" placeholder="Ingresa el número de comensales">
+    <button onclick="calcularIngredientes()">Calcular ingredientes</button>
+    <p id="resultado"></p>
+
+</div>
+
+<!-- Parte 5 -->
+    <div class="espacio">
+      <h1>Debe adivinar un número del 1 al 100</h1>
+      <label for="n">Ingrese un número:</label>
+      <input type="number" id="n" >
+      <button onclick="adivinaNum()">Vamo a jugar</button>
+      
+      <p id="Pista">Pista:</p>
+      <p id="IntentosRestantes">Intetis Restantes:</p>
+      <p id="Registrados">Numero resgistrados:</p>
+      <p id="Resultado">Resultado</p>
+    </div>
+
+<!-- Parte 6 -->
+    <div class="espacio">
+      <h1>Serie"Fibonacci"</h1>
+      <label for="cantidad">Ingrese un número: </label>
+      <input type="number" id="cantidad" >
+      <button onclick="Fibonacci()">Click Empezar</button>
+
+      <p id="ResultadoFCC">Resultado:</p>
+      
+    </div>
+
+<!-- Parte 7 -->
+    <div class="espacio">
+      <h1>Compare numeros</h1>
+      <label for="number1">1.</label>
+      <input type="number" id="number1" placeholder="Numero 1" >
+
+      <label for="number2">2.</label>
+      <input type="number" id="number2" placeholder="Numero 2" >
+
+      <button onclick="compararNum()">Comparar</button>
+      
+      <p id="ResultadoCMN">Resultado:</p>
+      
+    </div>
+
+<!-- Parte 8 -->
+    <div class="espacio">
+      <h1>Numero factorial</h1>
+      <label for="numeroFactorial"></label>
+      <input type="number" id="numeroFactorial" placeholder="Ingrese numero" >
+      <button onclick="calcularFactorial()">Calcular:</button>
+      
+      <p id="ResultadoFAC">Resultado:</p>
+      
+    </div>
+    
+<!-- Parte 9 -->
+    <div class="espacio">
+      <h1>Multiplo 6</h1>
+      <label for="numeroInicio">1.</label>
+      <input type="number" id="numeroInicio" placeholder="Ingrese numero" >
+
+      <label for="numeroFin">2.</label>
+      <input type="number" id="numeroFin" placeholder="Ingrese numero" >
+      <button onclick="MultiploSix()">Calcular:</button>
+      
+      <p id="ResultadoSIX">Resultado:</p>
+      
+    </div>
+
+<!-- Parte 10 -->
+    <div class="espacio">
+      <h1>Separar par e impar</h1>
+        <button onclick="generarArreglo()">Generar</button>
+      
+      <p id="arregloOriginal">Resultado:</p>
+      <p id="arregloPar">Par:</p>
+      <p id="arregloImpar">Impar:</p>
+      
+    </div>
+
+<!-- Parte 11 -->
+    <div class="espacio">
+      <h1>Eliminar multiplo 3</h1>
+        <button onclick="ArregloMultiplo3()">Generar</button>
+      
+      <p id="Original">Original:</p>
+      <p id="sinMultiplo3">Sin multiplo 3:</p>
+      
+      
+    </div>
+
+
+<!-- Parte 12 -->
+    <div class="espacio">
+      <h1>Triangulo </h1>
+      
+      <label for="lado1">Lado 1</label>
+      <input type="numero" id="lado1"> 
+
+      <label for="lado2">Lado 2</label>
+      <input type="numero" id="lado2">
+
+      <label for="lado3">Lado 1</label>
+      <input type="numero" id="lado3">
+
+        <button onclick="calcularTriangulo()">Generar</button>
+      
+      <p id="resultadoTriangulo">Resultado:</p>
+
+
+    </div>
+      
+
+<!-- Parte 13 -->
+    <div class="espacio">
+      <h1>Palabras</h1>
+      
+      <label>Ingrese palabras separadas por coma:</label>
+      <input type="text" id="palabras"> 
+        <button onclick="procesarPalabras()">procesar</button>
+      
+      <p id="original"></p>
+      <p id="longitudes"></p>
+      <p id="total"></p>
+      
+    </div>
+
+<!-- Parte 14 -->
+    <div class="espacio">
+        <h1>Invertir Arreglo</h1>
+
+        <button onclick="invertirArreglo()">Generar</button>
+
+        <p id="Normal"></p>
+        <p id="manual"></p>
+        <p id="reverse"></p>
+    </div>
+
+<!-- Parte 15 -->
+ <div class="espacio">
+    <h1>Calculadora</h1>
+        <label>Numero 1:</label>
+        <input type="number" id="operacion1">
+
+         <label>Numero 2:</label>
+         <input type="number" id="operacion2">
+
+        <label><input type="radio" name="operacion" value="suma"> Sumar</label>
+        <label><input type="radio" name="operacion" value="resta"> Restar</label>
+        <label><input type="radio" name="operacion" value="multiplicar"> Multiplicar</label>
+        <label><input type="radio" name="operacion" value="dividir"> Dividir</label>
+
+        <button onclick="calcular()">Calcular</button>
+        <p id="resultadoCalc">Resultado:</p>
+
+</div>
+    
+    </div>
+</body>
+</html>
